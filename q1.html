@@ -1,0 +1,26 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Change content inside HTML</title>
+</head>
+<body>
+    <!--div id="myElement">
+        <p>Welcome to my website!</p>
+    </div-->
+    
+    <div id="myElement">
+        <p id="text">Welcome to my website!</p>
+    </div>
+
+    <button onclick="changeText()">Click Here</button>
+
+    <script>
+        function changeText() 
+        {
+            document.getElementById("text").innerHTML = "Hello there!";
+        }
+    </script>
+
+</body>
+</html>
